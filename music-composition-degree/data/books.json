@@ -1,0 +1,64 @@
+{
+  "books": [
+    {
+      "title": "A Creative Approach to Music Fundamentals",
+      "author": "William Duckworth",
+      "edition": "9th ed.",
+      "isbn": "9780495090939",
+      "used_for": "MIT 21M.051",
+      "required": true,
+      "note": "Cheap used; foundational rudiments text.",
+      "purchase_search_url": "https://www.google.com/search?q=A+Creative+Approach+to+Music+Fundamentals+9780495090939"
+    },
+    {
+      "title": "333 Reading Exercises",
+      "author": "Zoltán Kodály",
+      "edition": null,
+      "isbn": "M060035661",
+      "used_for": "MIT 21M.051",
+      "required": true,
+      "note": "Sight-singing drill book.",
+      "purchase_search_url": "https://www.google.com/search?q=Kodaly+333+Reading+Exercises+ISMN+M060035661"
+    },
+    {
+      "title": "Harmony and Voice Leading",
+      "author": "Edward Aldwell, Carl Schachter (4th ed. adds Allen Cadwallader)",
+      "edition": "3rd ed. matches the MIT syllabus exactly; 4th ed. is current print",
+      "isbn": "9780155062429 (3rd ed.)",
+      "used_for": "MIT 21M.301, 21M.302",
+      "required": true,
+      "note": "The one real expense. Buy the 3rd edition used ($15-25) — chapter numbering matches the free MIT syllabus. The 4th edition (new, ~$60-100) works too but page/chapter numbers shift slightly.",
+      "purchase_search_url": "https://www.google.com/search?q=Aldwell+Schachter+Harmony+and+Voice+Leading+3rd+edition+used"
+    },
+    {
+      "title": "Five Centuries of Choral Music for Mixed Voices, Vol. 1",
+      "author": "Various composers",
+      "edition": null,
+      "isbn": null,
+      "used_for": "MIT 21M.301-304 sight-singing labs",
+      "required": true,
+      "note": "G. Schirmer choral anthology.",
+      "purchase_search_url": "https://www.google.com/search?q=Five+Centuries+of+Choral+Music+for+Mixed+Voices+Volume+1+Schirmer"
+    },
+    {
+      "title": "Music for Sight Singing",
+      "author": "Robert Ottman, Nancy Rogers",
+      "edition": "6th-7th ed.",
+      "isbn": "9780131456709 (6th ed.) / 9780131872349 (7th ed.)",
+      "used_for": "MIT 21M.302-304 musicianship labs",
+      "required": true,
+      "note": null,
+      "purchase_search_url": "https://www.google.com/search?q=Ottman+Rogers+Music+for+Sight+Singing"
+    },
+    {
+      "title": "Listening to Music",
+      "author": "Craig Wright",
+      "edition": "any recent edition",
+      "isbn": null,
+      "used_for": "Yale MUSI 112 / Coursera Intro to Classical Music",
+      "required": false,
+      "note": "Companion textbook; the video lectures work fine on their own, this deepens it.",
+      "purchase_search_url": "https://www.google.com/search?q=Craig+Wright+Listening+to+Music+textbook"
+    }
+  ]
+}

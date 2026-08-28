@@ -1,0 +1,43 @@
+{
+  "composers": [
+    {
+      "name": "Johann Sebastian Bach",
+      "why": "Primary target for counterpoint and chorale-writing (directly assigned in MIT 21M.301-303 and Yale MUSI 112 Lecture 13 & 16).",
+      "study_pieces": [
+        "The Well-Tempered Clavier (Books I & II) — for fugue and voice-leading",
+        "Chorale harmonizations (the 371 four-part chorales) — the exact model MIT 21M.303 uses",
+        "Brandenburg Concertos — for orchestration/counterpoint in ensemble writing",
+        "Cantata BWV 140, 'Wachet auf, ruft uns die Stimme' — discussed directly in Yale MUSI 112 Lecture 16"
+      ],
+      "notes_field": ""
+    },
+    {
+      "name": "Pyotr Ilyich Tchaikovsky",
+      "why": "Romantic orchestration and melodic writing; referenced in Yale MUSI 112 Lecture 20 (The Colossal Symphony).",
+      "study_pieces": [
+        "Symphony No. 5 and No. 6 ('Pathétique') — orchestration and large-scale form",
+        "The Nutcracker Suite — instrumentation and color, useful reference point next to Hisaishi/Faulconer's own orchestral color choices"
+      ],
+      "notes_field": ""
+    },
+    {
+      "name": "Joe Hisaishi",
+      "why": "User-cited influence (Studio Ghibli scores) — modern orchestral/hybrid writing built on classical harmonic language.",
+      "study_pieces": [
+        "Spirited Away — Symphonic Suite",
+        "Princess Mononoke — Symphonic Suite",
+        "Howl's Moving Castle — main theme and variations"
+      ],
+      "notes_field": "Good subject for analyzing how a modern composer reuses Romantic-era harmony and ostinato technique (compare to MUSI 112 Lecture 14 on ostinato form)."
+    },
+    {
+      "name": "Bruce Faulconer",
+      "why": "User-cited influence (Dragon Ball Z, Funimation dub score, 1999-2008) — DMA in composition, University of Texas.",
+      "study_pieces": [
+        "The Best of Dragon Ball Z, Vol. I-IX (his own remastered soundtrack series)",
+        "Dragon Amnesty — Concerto for Piano and Orchestra (2020, his concert-hall work)"
+      ],
+      "notes_field": "Useful case study in how a classically trained composer applies orchestral technique to genre/media scoring."
+    }
+  ]
+}

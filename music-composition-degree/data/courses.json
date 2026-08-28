@@ -1,0 +1,204 @@
+{
+  "courses": [
+    {
+      "id": "mit-21m051",
+      "order": 1,
+      "institution": "MIT OpenCourseWare",
+      "title": "Fundamentals of Music",
+      "code": "21M.051",
+      "url": "https://ocw.mit.edu/courses/21m-051-fundamentals-of-music-spring-2007/",
+      "download_url": "https://ocw.mit.edu/courses/21m-051-fundamentals-of-music-spring-2007/download/",
+      "format": "self-paced OCW materials (syllabus, assignments, exam solutions)",
+      "description": "Rudiments of Western music: notation, rhythm, melody, scales, key signatures, chords.",
+      "modules": [
+        { "title": "Unit I: Elements of music", "completed": false },
+        { "title": "Unit II: Rhythm + pitch = melody", "completed": false },
+        { "title": "Unit III: Major scales", "completed": false },
+        { "title": "Unit IV: Major key signatures", "completed": false },
+        { "title": "Unit V: Major-minor key relationships", "completed": false },
+        { "title": "Unit VI: Minor scale types", "completed": false },
+        { "title": "Unit VII: Foundations in tonal harmony", "completed": false }
+      ]
+    },
+    {
+      "id": "mit-21m301",
+      "order": 2,
+      "institution": "MIT OpenCourseWare",
+      "title": "Harmony and Counterpoint I",
+      "code": "21M.301",
+      "url": "https://ocw.mit.edu/courses/21m-301-harmony-and-counterpoint-i-spring-2005/",
+      "download_url": "https://ocw.mit.edu/courses/21m-301-harmony-and-counterpoint-i-spring-2005/download/",
+      "format": "self-paced OCW materials (syllabus, problem sets, exams with solutions)",
+      "description": "Diatonic harmony, two-part counterpoint, tones of figuration — 18th-century central European classical practice.",
+      "modules": [
+        { "title": "Keys, scales, modes, intervals", "completed": false },
+        { "title": "Rhythm and meter; triads and seventh chords", "completed": false },
+        { "title": "Procedures of four-part writing", "completed": false },
+        { "title": "Rules for two-part counterpoint", "completed": false },
+        { "title": "Root-position tonic and dominant harmony", "completed": false },
+        { "title": "Full problem sets (see downloaded course zip for complete lecture-by-lecture list)", "completed": false }
+      ]
+    },
+    {
+      "id": "mit-21m302",
+      "order": 3,
+      "institution": "MIT OpenCourseWare",
+      "title": "Harmony and Counterpoint II",
+      "code": "21M.302",
+      "url": "https://ocw.mit.edu/courses/21m-302-harmony-and-counterpoint-ii-spring-2005/",
+      "download_url": "https://ocw.mit.edu/courses/21m-302-harmony-and-counterpoint-ii-spring-2005/download/",
+      "format": "self-paced OCW materials",
+      "description": "Chromatic harmony (vii°7, bII6, augmented-sixth chords) and chromatic modulation. Final project: theme and two variations in Classical style.",
+      "modules": [
+        { "title": "Review of 21M.301 material", "completed": false },
+        { "title": "Chromatic harmony: vii°7, bII6", "completed": false },
+        { "title": "Augmented sixth chords", "completed": false },
+        { "title": "Chromatic modulation", "completed": false },
+        { "title": "Keyboard and sight-singing lab work", "completed": false },
+        { "title": "Final project: theme and two variations", "completed": false }
+      ]
+    },
+    {
+      "id": "yale-musi112",
+      "order": 4,
+      "institution": "Yale (Open Yale Courses / YouTube)",
+      "title": "Listening to Music",
+      "code": "MUSI 112",
+      "url": "https://www.youtube.com/playlist?list=PLh9mgdi4rNezhx8YiGIV8I22ICSuzslja",
+      "download_url": "https://archive.org/details/OYC.Listening.to.Music",
+      "format": "23 video/audio lectures, Craig Wright",
+      "description": "How music is put together: instruments, rhythm, melody, harmony, form. Directly covers Bach, orchestration, and symphonic form.",
+      "modules": [
+        { "title": "1. Introduction", "completed": false },
+        { "title": "2. Introduction to Instruments and Musical Genres", "completed": false },
+        { "title": "3. Rhythm: Fundamentals", "completed": false },
+        { "title": "4. Rhythm: Jazz, Pop and Classical", "completed": false },
+        { "title": "5. Melody: Notes, Scales, Nuts and Bolts", "completed": false },
+        { "title": "6. Melody: Mozart and Wagner", "completed": false },
+        { "title": "7. Harmony: Chords and How to Build Them", "completed": false },
+        { "title": "8. Bass Patterns: Blues and Rock", "completed": false },
+        { "title": "9. Sonata-Allegro Form: Mozart and Beethoven", "completed": false },
+        { "title": "10. Sonata-Allegro and Theme and Variations", "completed": false },
+        { "title": "11. Form: Rondo, Sonata-Allegro and Theme and Variations (cont.)", "completed": false },
+        { "title": "12. Guest Conductor: Saybrook Orchestra", "completed": false },
+        { "title": "13. Fugue: Bach, Bizet and Bernstein", "completed": false },
+        { "title": "14. Ostinato Form in the Music of Purcell, Pachelbel, Elton John and Vitamin C", "completed": false },
+        { "title": "15. Gregorian Chant and Music in the Sistine Chapel", "completed": false },
+        { "title": "16. Baroque Music: The Vocal Music of Johann Sebastian Bach", "completed": false },
+        { "title": "17. Mozart and His Operas", "completed": false },
+        { "title": "18. Piano Music of Mozart and Beethoven", "completed": false },
+        { "title": "19. Romantic Opera: Verdi's La Traviata, Bocelli, Pavarotti and Domingo", "completed": false },
+        { "title": "20. The Colossal Symphony: Beethoven, Berlioz, Mahler and Shostakovich", "completed": false },
+        { "title": "21. Musical Impressionism and Exoticism: Debussy, Ravel and Monet", "completed": false },
+        { "title": "22. Modernism and Mahler", "completed": false },
+        { "title": "23. Review of Musical Style", "completed": false }
+      ]
+    },
+    {
+      "id": "yale-coursera-classical",
+      "order": 5,
+      "institution": "Yale (Coursera)",
+      "title": "Introduction to Classical Music",
+      "code": null,
+      "url": "https://www.coursera.org/learn/introclassicalmusic",
+      "download_url": null,
+      "format": "free audit, ~6-8 weeks",
+      "description": "Craig Wright again, Middle Ages through Puccini, with live instrument demonstrations.",
+      "modules": [
+        { "title": "Middle Ages: chant and dance music", "completed": false },
+        { "title": "Renaissance", "completed": false },
+        { "title": "Early Baroque opera", "completed": false },
+        { "title": "Program music (Vivaldi, Berlioz)", "completed": false },
+        { "title": "Romantic symphonies and opera", "completed": false },
+        { "title": "Final module: Puccini", "completed": false }
+      ]
+    },
+    {
+      "id": "harvardx-first-nights",
+      "order": 6,
+      "institution": "HarvardX (edX)",
+      "title": "First Nights",
+      "code": null,
+      "url": "https://www.edx.org/learn/music-arts/harvard-university-first-nights-beethoven-s-9th-symphony-and-the-19th-century-orchestra",
+      "download_url": null,
+      "format": "5 free-audit modules, Thomas Forrest Kelly",
+      "description": "Deep dives into landmark orchestral works — the best free resource for understanding symphonic/orchestral construction.",
+      "modules": [
+        { "title": "Monteverdi's L'Orfeo and the Birth of Opera", "completed": false },
+        { "title": "Handel's Messiah and Baroque Oratorio", "completed": false },
+        { "title": "Beethoven's 9th Symphony and the 19th-Century Orchestra", "completed": false },
+        { "title": "Berlioz's Symphonie Fantastique and Program Music in the 19th Century", "completed": false },
+        { "title": "Stravinsky's The Rite of Spring: Modernism, Ballet, and Riots", "completed": false }
+      ]
+    },
+    {
+      "id": "mit-21m303",
+      "order": 7,
+      "institution": "MIT OpenCourseWare",
+      "title": "Writing in Tonal Forms I",
+      "code": "21M.303",
+      "url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/",
+      "download_url": "https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/download/",
+      "format": "self-paced OCW materials (includes recorded student compositions)",
+      "description": "Original composition modeled directly on Bach chorale preludes, Haydn/Mozart/Beethoven minuets and trios, Schubert/Schumann songs.",
+      "modules": [
+        { "title": "Analysis: Bach chorale preludes", "completed": false },
+        { "title": "Composition project 1", "completed": false },
+        { "title": "Analysis: Haydn/Mozart/Beethoven minuets and trios", "completed": false },
+        { "title": "Analysis: Schubert/Schumann character pieces", "completed": false },
+        { "title": "Composition project 2", "completed": false }
+      ]
+    },
+    {
+      "id": "mit-21m304",
+      "order": 8,
+      "institution": "MIT OpenCourseWare",
+      "title": "Writing in Tonal Forms II",
+      "code": "21M.304",
+      "url": "https://ocw.mit.edu/courses/21m-304-writing-in-tonal-forms-ii-spring-2009/",
+      "download_url": "https://ocw.mit.edu/courses/21m-304-writing-in-tonal-forms-ii-spring-2009/download/",
+      "format": "self-paced OCW materials (lecture videos of composition workshops)",
+      "description": "Sonata-form movement for string quartet; short works exploring expanded tonal techniques of the late 19th/early 20th century.",
+      "modules": [
+        { "title": "Sonata-form movement for string quartet", "completed": false },
+        { "title": "Analysis: Mozart string quartets", "completed": false },
+        { "title": "Short work in expanded tonal idiom", "completed": false },
+        { "title": "Composition workshop / peer feedback", "completed": false }
+      ]
+    },
+    {
+      "id": "mit-21m065",
+      "order": 9,
+      "institution": "MIT OpenCourseWare",
+      "title": "Introduction to Musical Composition",
+      "code": "21M.065",
+      "url": "https://ocw.mit.edu/courses/21m-065-introduction-to-musical-composition-spring-2014/",
+      "download_url": "https://ocw.mit.edu/courses/21m-065-introduction-to-musical-composition-spring-2014/download/",
+      "format": "self-paced OCW materials, no prerequisites",
+      "description": "Idea-driven composition and ear-training; good cross-training since you already write by ear in rock/metal/country.",
+      "modules": [
+        { "title": "Developing ways of listening", "completed": false },
+        { "title": "Notating your own ideas for other performers", "completed": false },
+        { "title": "Composition project 1", "completed": false },
+        { "title": "Composition project 2", "completed": false }
+      ]
+    },
+    {
+      "id": "berklee-orchestration-bonus",
+      "order": 10,
+      "institution": "Berklee Online (not Ivy — free bonus)",
+      "title": "The Hollywood Sound: Orchestration Techniques for the Scoring Stage",
+      "code": null,
+      "url": "https://welcome.online.berklee.edu/Orchestration-Techniques-Course.html",
+      "download_url": null,
+      "format": "free abridged 4-week course",
+      "description": "Practical orchestration: how sections combine and balance. Directly useful for studying Hisaishi/Faulconer-style scoring.",
+      "modules": [
+        { "title": "Orchestral color vs. range", "completed": false },
+        { "title": "Orchestral mockups: note transitions", "completed": false },
+        { "title": "Section balance", "completed": false },
+        { "title": "Final module", "completed": false }
+      ]
+    }
+  ]
+}
